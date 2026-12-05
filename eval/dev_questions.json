@@ -1,0 +1,14 @@
+[
+  {"id": "D01", "question": "When was KJSIT established?", "answerable": true, "must_include": ["2001"]},
+  {"id": "D02", "question": "Who is the HOD of the IT department?", "answerable": true, "must_include": ["Radhika Kotecha"]},
+  {"id": "D03", "question": "How many books are in the library?", "answerable": true, "must_include": ["25,000"]},
+  {"id": "D04", "question": "What is the name of the technical fest?", "answerable": true, "must_include": ["RENAISSANCE"]},
+  {"id": "D05", "question": "What is the first year fee for open category students?", "answerable": true, "must_include": ["1,83,500"]},
+  {"id": "D06", "question": "Is the college autonomous?", "answerable": true, "must_include": ["autonomous status"]},
+  {"id": "D07", "question": "Which honours degrees can I take?", "answerable": true, "must_include": ["Blockchain"]},
+  {"id": "D08", "question": "What is the wifi password?", "answerable": false},
+  {"id": "D09", "question": "Who is the principal of KJSIT?", "answerable": false},
+  {"id": "D10", "question": "What are the canteen timings?", "answerable": false},
+  {"id": "D11", "question": "What is the hostel fee per year?", "answerable": false},
+  {"id": "D12", "question": "When does the IT department's semester exam start?", "answerable": false}
+]

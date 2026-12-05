@@ -1,0 +1,12 @@
+[
+  {"id": "F01", "question": "Which university awards the degree?", "answerable": true, "must_include": ["University of Mumbai"]},
+  {"id": "F02", "question": "What is the SC/ST fee for direct second year?", "answerable": true, "must_include": ["5,784"]},
+  {"id": "F03", "question": "How many e-books does the library have?", "answerable": true, "must_include": ["16,000"]},
+  {"id": "F04", "question": "Which company gave the 13.8 LPA package?", "answerable": true, "must_include": ["IDFC First Bank"]},
+  {"id": "F05", "question": "Which labs are part of semester 3 and 4 in IT?", "answerable": true, "must_include": ["Java"]},
+  {"id": "F06", "question": "Who led the BeliefSat team?", "answerable": true, "must_include": ["Umesh Shinde"]},
+  {"id": "F07", "question": "What is the dress code at KJSIT?", "answerable": false},
+  {"id": "F08", "question": "Who is the placement officer for the IT department?", "answerable": false},
+  {"id": "F09", "question": "How much is the bus fare to the campus?", "answerable": false},
+  {"id": "F10", "question": "When will the IT department's next hackathon be held?", "answerable": false}
+]
